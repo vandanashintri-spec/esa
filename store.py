@@ -13,3 +13,4 @@ for name, price in products:
     total += price
 
 print(f"Total payable amount: Rs. {total}")
+print("hi")
