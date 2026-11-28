@@ -1,25 +1,15 @@
-shoes=input("enter shoes name:")
-sh_price=int(input("enter shoe price:"))
-clothes=input("enter clothe name:")
-cl_price=int(input("enter clothe price:"))
-smartphone=input("enter phone brand:")
-sphone_price=int(input("enter phone price:"))
-smartwatch=input("enter watch brand:")
-swatch_price=int(input("enter watch price:"))
-bluetooth=input("enter brand name of bluetooth:")
-blue_price=int(input("enter bluetooth price:"))
+products = []
+n = int(input("Enter the number of products: "))
 
-Total = sh_price + cl_price + sphone_price + swatch_price +blue_price
+for i in range(n):
+    name = input(f"Enter the name of product {i + 1}: ")
+    price = int(input(f"Enter the price of {name}: Rs. "))
+    products.append((name, price))
 
-print("shoe name:",shoes)
-print("shoe price:",sh_price)
-print("clothe name:",clothes)
-print("clothe price:",cl_price)
-print("phone brand:",smartphone)
-print("phone price:",sphone_price)
-print("watch brand:",smartwatch)
-print("watch price:",swatch_price)
-print("bluetooth name:",bluetooth)
-print("bluetooth price:",blue_price)
-print("devops esa")
-print("total payable amount Rs.:",Total)
+total = 0
+
+for name, price in products:
+    print(f"{name}: Rs. {price}")
+    total += price
+
+print(f"Total payable amount: Rs. {total}")
