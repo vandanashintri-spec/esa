@@ -6,8 +6,10 @@ smartphone=input("enter phone brand:")
 sphone_price=int(input("enter phone price:"))
 smartwatch=input("enter watch brand:")
 swatch_price=int(input("enter watch price:"))
+bluetooth=input("enter brand name of bluetooth:")
+blue_price=int(input("enter bluetooth price:"))
 
-Total = sh_price + cl_price + sphone_price + swatch_price
+Total = sh_price + cl_price + sphone_price + swatch_price +blue_price
 
 print("shoe name:",shoes)
 print("shoe price:",sh_price)
@@ -16,5 +18,7 @@ print("clothe price:",cl_price)
 print("phone brand:",smartphone)
 print("phone price:",sphone_price)
 print("watch brand:",smartwatch)
-print("phone price:",swatch_price)
+print("watch price:",swatch_price)
+print("bluetooth name:",bluetooth)
+print("bluetooth price:",blue_price)
 print("total payable amount Rs.:",Total)
